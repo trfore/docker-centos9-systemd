@@ -1,1 +1,1 @@
-{ "baseos": { "name": "quay.io/centos/centos", "digest": "sha256:712c1f756bf584e0cdb32c8455040904dee860b4b06167aa6c8bebabd34a7b39", "layer": "sha256:2300a2407e382bd0f2c8cb0ee4a9f1946133752c987f5fdea75f79389ea1f709", "created": "2026-12-09T02:06:20.102099808Z" } }
+{ "baseos": { "name": "quay.io/centos/centos", "digest": "sha256:b33c02027732769fe042ef2c4b9ae7ba3f60bd9c04cc4bc0bae4ab99b25c9da9", "layer": "sha256:4856b5e7daa5e3a4ed23a9bac99b0f90f2c39b548cdc6991a855529807207d19", "created": "2026-12-16T01:51:25.572491588Z" } }
